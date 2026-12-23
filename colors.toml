@@ -1,0 +1,36 @@
+mode = "dark"
+
+# Großglockner at sunset: twilight indigo sky, snow, alpenglow, glacier ice,
+# and the Adriatic shimmering on the southern horizon.
+accent = "#f2a65a"
+selection = "#2f2848"
+muted = "#4a4166"
+
+splash_accent = "#f2a65a"
+splash_foreground = "#e4dff0"
+
+background = "#171425"
+dark_background = "#110f1c"
+darker_background = "#0b0a13"
+lighter_background = "#221d36"
+
+foreground = "#d9d4e8"
+dark_foreground = "#7d74a0"
+light_foreground = "#e4dff0"
+bright_foreground = "#f4f1fa"
+
+red = "#ef6f7a"
+yellow = "#f2c46d"
+orange = "#f2a65a"
+green = "#8fcf9a"
+cyan = "#4fc6c9"
+blue = "#7f9cf0"
+magenta = "#c792ea"
+brown = "#8a5a44"
+
+bright_red = "#ff8f98"
+bright_yellow = "#ffd98a"
+bright_green = "#a9e6b3"
+bright_cyan = "#76e0e2"
+bright_blue = "#a3baff"
+bright_magenta = "#ddb3ff"
