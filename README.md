@@ -12,12 +12,12 @@ omarchy theme install https://github.com/achildrenmile/omarchy-grossglockner-the
 
 ## Backgrounds
 
-1. Alpenglow over the coast
-2. Summit cross at sunset
+1. Sea of peaks
+2. Frost cross
 3. Sea of clouds
-4. Blue hour
+4. Two moons
 
-The scenes are fictional, AI-generated fantasy images (ChatGPT), upscaled to 3840×2160.
+The scenes are fictional, inspired by the view from the Grossglockner: AI-generated fantasy images (ChatGPT) with floating islands, two moons and glowing glaciers, upscaled to 3840×2160.
 
 ## License
 
