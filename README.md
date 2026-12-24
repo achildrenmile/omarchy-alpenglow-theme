@@ -1,4 +1,4 @@
-# Grossglockner – Omarchy theme
+# Alpenglow – Omarchy theme
 
 A dark [Omarchy](https://omarchy.org) theme: sunset from a summit cross high in the Alps, looking south over a sea of peaks to the Adriatic.
 
@@ -7,7 +7,7 @@ Twilight indigo background, snow-white text, alpenglow orange accent, glacier bl
 ## Install
 
 ```bash
-omarchy theme install https://github.com/achildrenmile/omarchy-grossglockner-theme
+omarchy theme install https://github.com/achildrenmile/omarchy-alpenglow-theme
 ```
 
 ## Backgrounds
